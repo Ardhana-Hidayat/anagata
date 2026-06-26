@@ -1,0 +1,825 @@
+<!-- =========================================================
+     ANAGATA COFFEE — index.html
+     Proudly Brewing at Village Since 2023
+     Sample Portfolio by KAIZEN (kaizen.dev)
+     ========================================================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anagata Coffee — Proudly Brewing at Village Since 2023 | Slahung, Ponorogo</title>
+  <meta name="description" content="Coffee shop pertama di kawasan Slahung, Ponorogo. Konsep industrial minimalis, suasana desa yang tenang, kopi berkualitas mulai Rp 4.000. Desa Broto, Kec. Slahung.">
+  <meta name="keywords" content="anagata coffee, coffee shop slahung, cafe ponorogo, kopi desa ponorogo, anagata broto">
+  <meta property="og:title" content="Anagata Coffee — Brewing at Village Since 2023">
+  <meta property="og:description" content="Proudly brewing coffees at village since 2023. Slahung, Ponorogo.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1C1C1C">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     IG STORY REMINDER BANNER
+     ========================================================= -->
+<div id="ig-reminder" role="alert">
+  <i class="fa-brands fa-instagram" style="color:var(--amber);"></i>
+  <span>
+    Jam buka kami fleksibel —
+    <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener">
+      cek IG Story @anagatacoffee
+    </a>
+    sebelum berkunjung.
+  </span>
+  <button id="ig-reminder-close" aria-label="Tutup notifikasi">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+</div>
+
+
+<!-- =========================================================
+     NAVBAR
+     ========================================================= -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navigasi Utama">
+  <div class="container">
+    <div class="nav-inner">
+
+      <a href="#beranda" class="nav-logo" aria-label="Anagata Coffee — Beranda">
+        <span class="logo-anagata">ANAGATA</span>
+        <span class="logo-dot">·</span>
+        <span class="logo-coffee">COFFEE</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#suasana">Suasana</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+        <li>
+          <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener"
+             class="btn-nav-cta" id="nav-kunjungi">
+            Kunjungi Kami &rarr;
+          </a>
+        </li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigasi Mobile">
+  <button class="mobile-menu-close" id="mobile-close" aria-label="Tutup menu">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <a href="#tentang">Tentang</a>
+  <a href="#menu">Menu</a>
+  <a href="#suasana">Suasana</a>
+  <a href="#keunggulan">Keunggulan</a>
+  <a href="#lokasi">Lokasi</a>
+  <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener" class="mobile-menu-cta">
+    Kunjungi &rarr;
+  </a>
+</div>
+
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+<section id="beranda" aria-label="Halaman Utama">
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Konten kiri -->
+      <div class="hero-content">
+        <span class="hero-est">— EST. 2023 · SLAHUNG, PONOROGO —</span>
+
+        <h1 class="hero-h1">
+          <span class="line-1">PROUDLY</span><br>
+          <span class="line-2">BREWING</span><br>
+          <span class="line-3">AT VILLAGE.</span>
+        </h1>
+
+        <p class="hero-tagline">Coffee shop pertama di Kecamatan Slahung.</p>
+
+        <p class="hero-body">
+          Kami percaya kopi yang baik tidak harus ada di kota. Sejak 2023,
+          Anagata hadir di Desa Broto dengan kualitas yang tidak kalah —
+          dan harga yang jauh lebih jujur.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#menu" class="btn-amber" id="hero-lihat-menu">
+            <i class="fa-solid fa-mug-hot"></i> LIHAT MENU
+          </a>
+          <a href="#lokasi" class="btn-outline-amber" id="hero-temukan">
+            TEMUKAN KAMI <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="hero-strip">
+          <div class="hero-strip-item">
+            <div class="strip-icon-an">📍</div>
+            <span class="strip-label-an">Desa Broto, Slahung</span>
+            <span class="strip-val-an">Kab. Ponorogo</span>
+          </div>
+          <div class="hero-strip-item">
+            <div class="strip-icon-an">☕</div>
+            <span class="strip-label-an">Mulai Rp 4.000</span>
+            <span class="strip-val-an">Harga yang jujur</span>
+          </div>
+          <div class="hero-strip-item">
+            <div class="strip-icon-an">🌿</div>
+            <span class="strip-label-an">Since 2023</span>
+            <span class="strip-val-an">Pelopor di Slahung</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual kanan -->
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&h=875&fit=crop&auto=format&q=80"
+            alt="Suasana Anagata Coffee — Industrial Minimalis di Desa Broto"
+            loading="eager"
+          >
+          <div class="hero-img-badge">Since 2023</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     TENTANG — LIGHT
+     ========================================================= -->
+<section id="tentang" class="section-padding alt-section" aria-label="Tentang Anagata">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Teks kiri -->
+      <div class="fade-in">
+        <div class="section-marker"></div>
+        <span class="section-label">Tentang Kami</span>
+        <h2 class="section-h2 section-h2-dark">TENTANG<br>ANAGATA</h2>
+
+        <p>
+          Anagata lahir dari satu keyakinan sederhana: kopi yang baik seharusnya
+          bisa dinikmati siapa saja, di mana saja — termasuk di desa.
+        </p>
+        <p>
+          Berlokasi di Desa Broto, Kecamatan Slahung, kami adalah coffee shop
+          pertama yang hadir di kawasan ini. Bukan sekadar tempat ngopi, Anagata
+          adalah bukti bahwa desa pun bisa punya ruang untuk kualitas dan estetika.
+        </p>
+        <p>
+          Dengan arsitektur industrial minimalis, bangku estetik, dan suasana
+          terbuka yang adem — kami tidak hanya menyajikan kopi. Kami menyajikan
+          alasan untuk duduk lebih lama.
+        </p>
+
+        <div class="about-quote-block">
+          <p>"Proudly brewing coffees at village since 2023."</p>
+          <cite>— @anagatacoffee</cite>
+        </div>
+      </div>
+
+      <!-- Stats kanan (charcoal cards di section terang) -->
+      <div class="about-stats fade-in">
+        <div class="stat-dark">
+          <div class="stat-dark-num">2023</div>
+          <div class="stat-dark-label">Tahun berdiri —<br>pioneer Slahung</div>
+        </div>
+        <div class="stat-dark">
+          <div class="stat-dark-num">Rp 4K</div>
+          <div class="stat-dark-label">Mulai dari —<br>harga paling terjangkau</div>
+        </div>
+        <div class="stat-dark">
+          <div class="stat-dark-num">3K+</div>
+          <div class="stat-dark-label">Followers Instagram —<br>@anagatacoffee</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     MENU — DARK
+     ========================================================= -->
+<section id="menu" class="section-padding" aria-label="Menu Anagata Coffee">
+  <div class="container">
+    <div class="section-marker fade-in"></div>
+    <span class="section-label fade-in">Pilihan Kami</span>
+    <h2 class="section-h2 fade-in">MENU KAMI</h2>
+    <p class="menu-sub fade-in">Harga terjangkau, rasa tidak main-main.</p>
+
+    <!-- Tabs -->
+    <div class="menu-tabs fade-in" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-target="tab-kopi" id="btn-kopi">
+        ☕ KOPI
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-nonkopi" id="btn-nonkopi">
+        🍵 NON-KOPI
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-snack" id="btn-snack">
+        🍰 SNACK &amp; DESSERT
+      </button>
+    </div>
+
+    <!-- TAB: KOPI -->
+    <div class="menu-panel active" id="tab-kopi" role="tabpanel" aria-labelledby="btn-kopi">
+      <div class="menu-grid">
+
+        <div class="menu-card fade-in">
+          <div>
+            <div class="menu-card-name">AMERICANO</div>
+            <div class="menu-card-desc">
+              Espresso + air panas.<br>Bersih, clean, fokus.
+            </div>
+          </div>
+          <div class="menu-card-footer">
+            <span class="menu-card-price">Rp 10.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div>
+            <div class="menu-card-name">CAPPUCCINO</div>
+            <div class="menu-card-desc">
+              Espresso + steamed milk.<br>Balance sempurna.
+            </div>
+          </div>
+          <div class="menu-card-footer">
+            <span class="menu-card-price">Rp 12.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <span class="badge-fav-an">⭐ FAVORIT</span>
+          <div>
+            <div class="menu-card-name">SPLIT SHOT</div>
+            <div class="menu-card-desc">
+              Double ristretto —<br>buat yang serius ngopi.
+            </div>
+          </div>
+          <div class="menu-card-footer">
+            <span class="menu-card-price">Rp 13.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div>
+            <div class="menu-card-name">KOPI SUSU</div>
+            <div class="menu-card-desc">
+              Kopi lokal + susu segar.<br>Signature andalan.
+            </div>
+          </div>
+          <div class="menu-card-footer">
+            <span class="menu-card-price">Rp 12.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div>
+            <div class="menu-card-name">ESPRESSO</div>
+            <div class="menu-card-desc">
+              Shots murni. Pekat,<br>berani, apa adanya.
+            </div>
+          </div>
+          <div class="menu-card-footer">
+            <span class="menu-card-price">Rp 8.000</span>
+          </div>
+        </div>
+
+        <div class="menu-card fade-in">
+          <div>
+            <div class="menu-card-name">LATTE</div>
+            <div class="menu-card-desc">
+              Espresso + milk foam.<br>Lembut dan creamy.
+            </div>
+          </div>
+          <div class="menu-card-footer">
+            <span class="menu-card-price">Rp 13.000</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB: NON-KOPI -->
+    <div class="menu-panel" id="tab-nonkopi" role="tabpanel" aria-labelledby="btn-nonkopi">
+      <div class="menu-list-an fade-in">
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-leaf"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">
+              MATCHA LATTE
+              <span class="badge-fav-an" style="position:static; margin-left:4px;">⭐ FAVORIT</span>
+            </div>
+            <div class="menu-row-desc-an">Matcha premium, lembut, menenangkan.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 10.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-mug-hot"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">CHOCOLATE MILK</div>
+            <div class="menu-row-desc-an">Cokelat hangat atau dingin sesuai selera.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 9.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-lemon"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">LEMON TEA</div>
+            <div class="menu-row-desc-an">Segar &amp; ringan — cocok untuk sore desa.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 7.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">TEH TARIK</div>
+            <div class="menu-row-desc-an">Klasik yang tidak pernah gagal.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 6.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-droplet"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">SUSU SEGAR</div>
+            <div class="menu-row-desc-an">Murni tanpa tambahan — apa adanya.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 5.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-glass-water"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">AIR MINERAL</div>
+            <div class="menu-row-desc-an">Sederhana, karena tidak semua harus rumit.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 4.000</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB: SNACK & DESSERT -->
+    <div class="menu-panel" id="tab-snack" role="tabpanel" aria-labelledby="btn-snack">
+      <div class="menu-list-an fade-in">
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-bread-slice"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">
+              BANANA BREAD
+              <span class="badge-fav-an" style="position:static; margin-left:4px;">⭐ FAVORIT</span>
+            </div>
+            <div class="menu-row-desc-an">Soft, harum, bikin nagih — teman sempurna kopi.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 10.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-bread-slice"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">
+              BANANA CHOCO BREAD
+              <span class="badge-fav-an" style="position:static; margin-left:4px;">⭐ FAVORIT</span>
+            </div>
+            <div class="menu-row-desc-an">Versi coklat dari favorit kami — lebih indulgent.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 12.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-cake-candles"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">CHEESECAKE</div>
+            <div class="menu-row-desc-an">Creamy, tidak terlalu manis — presisi rasa.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 15.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-ice-cream"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">PUDING CARAMEL</div>
+            <div class="menu-row-desc-an">Manis legit, tekstur lembut meluncur.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 8.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-cookie-bite"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">MATIHA</div>
+            <div class="menu-row-desc-an">Snack khas Anagata — hanya ada di sini.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 7.000</div>
+        </div>
+
+        <div class="menu-row-an">
+          <div class="menu-row-icon-an"><i class="fa-solid fa-fire"></i></div>
+          <div class="menu-row-info-an">
+            <div class="menu-row-name-an">ROTI BAKAR</div>
+            <div class="menu-row-desc-an">Hangat, sederhana, selalu menyenangkan.</div>
+          </div>
+          <div class="menu-row-price-an">Rp 8.000</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =========================================================
+     SUASANA — BENTO GALLERY
+     ========================================================= -->
+<section id="suasana" class="section-padding" aria-label="Suasana Anagata">
+  <div class="container">
+    <div class="section-marker fade-in"></div>
+    <span class="section-label fade-in">Galeri</span>
+    <h2 class="section-h2 fade-in">SUASANA</h2>
+
+    <div class="galeri-bento-an fade-in">
+
+      <!-- Large: Area Duduk Utama -->
+      <div class="bento-an">
+        <img
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&h=960&fit=crop&auto=format&q=80"
+          alt="Area Duduk Utama Anagata Coffee — Industrial View"
+          loading="lazy"
+        >
+        <div class="bento-an-overlay">
+          <div class="bento-an-overlay-text">
+            📸 @anagatacoffee<br>
+            <span style="font-size:11px; font-weight:400; color:var(--krem-mid);">Area Duduk Utama</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detail Interior -->
+      <div class="bento-an">
+        <img
+          src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Detail Interior Anagata Coffee"
+          loading="lazy"
+        >
+        <div class="bento-an-overlay">
+          <div class="bento-an-overlay-text">📸 Detail Interior</div>
+        </div>
+      </div>
+
+      <!-- Meja Bar & Kopi -->
+      <div class="bento-an">
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Meja Bar dan Kopi Anagata"
+          loading="lazy"
+        >
+        <div class="bento-an-overlay">
+          <div class="bento-an-overlay-text">📸 Meja Bar &amp; Kopi</div>
+        </div>
+      </div>
+
+      <!-- Outdoor Area -->
+      <div class="bento-an">
+        <img
+          src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Area Outdoor Anagata Coffee"
+          loading="lazy"
+        >
+        <div class="bento-an-overlay">
+          <div class="bento-an-overlay-text">📸 Outdoor Area</div>
+        </div>
+      </div>
+
+      <!-- Corner Cozy -->
+      <div class="bento-an">
+        <img
+          src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&h=400&fit=crop&auto=format&q=80"
+          alt="Corner Cozy Anagata Coffee"
+          loading="lazy"
+        >
+        <div class="bento-an-overlay">
+          <div class="bento-an-overlay-text">📸 Corner Cozy</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Quote galeri -->
+    <p class="galeri-quote fade-in">
+      "A coffee shop that grows where the city hasn't reached yet."
+    </p>
+
+  </div>
+</section>
+
+
+<!-- =========================================================
+     KEUNGGULAN — LIGHT
+     ========================================================= -->
+<section id="keunggulan" class="section-padding alt-section" aria-label="Keunggulan Anagata">
+  <div class="container">
+    <div class="section-marker fade-in"></div>
+    <span class="section-label fade-in">Kenapa Kami</span>
+    <h2 class="section-h2 section-h2-dark fade-in">KENAPA ANAGATA?</h2>
+    <p style="font-size:14px; color:#888; margin-bottom:0;" class="fade-in">
+      Karena kopi yang baik tidak harus jauh dari rumah.
+    </p>
+
+    <div class="keunggulan-grid">
+
+      <div class="keunggulan-card fade-in">
+        <span class="keunggulan-icon"><i class="fa-solid fa-mug-hot"></i></span>
+        <h3>KOPI BERKUALITAS</h3>
+        <p>Beans pilihan, diseduh dengan teknik yang serius. Bukan sekadar kopi — pengalaman di setiap tegukan.</p>
+      </div>
+
+      <div class="keunggulan-card fade-in">
+        <span class="keunggulan-icon"><i class="fa-solid fa-tag"></i></span>
+        <h3>HARGA JUJUR</h3>
+        <p>Mulai dari Rp 4.000. Tidak perlu ke kota untuk kopi yang baik — dan tidak perlu kantong tebal.</p>
+      </div>
+
+      <div class="keunggulan-card fade-in">
+        <span class="keunggulan-icon"><i class="fa-solid fa-tree"></i></span>
+        <h3>SUASANA DESA</h3>
+        <p>Tenang, terbuka, jauh dari hingar-bingar kota. Duduk lebih lama, berpikir lebih jernih.</p>
+      </div>
+
+      <div class="keunggulan-card fade-in">
+        <span class="keunggulan-icon"><i class="fa-solid fa-location-dot"></i></span>
+        <h3>PIONEER SLAHUNG</h3>
+        <p>Coffee shop pertama di kawasan Kecamatan Slahung. Kami tidak mengikuti — kami yang memulai.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     TESTIMONI — DARK
+     ========================================================= -->
+<section id="testimoni" class="section-padding" aria-label="Testimoni">
+  <div class="container">
+    <div class="section-marker fade-in"></div>
+    <span class="section-label fade-in">Kata Mereka</span>
+    <h2 class="section-h2 fade-in">KATA MEREKA</h2>
+
+    <div class="testimoni-wrap fade-in">
+
+      <div class="testi-card-an">
+        <div class="testi-qmark-an">"</div>
+        <p class="testi-text-an">
+          Matcha seharga 10k yang enak dan nikmat. Dan jangan lupa coba
+          banana bread-nya yang sangat lezat! Tempat yang bikin kangen
+          untuk kembali lagi.
+        </p>
+        <div class="testi-footer-an">
+          <div class="testi-avatar-an"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-meta-an">
+            <strong>Pengunjung Anagata</strong>
+            <span>Lemon8 Review</span>
+            <div class="testi-stars-an">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card-an">
+        <div class="testi-qmark-an">"</div>
+        <p class="testi-text-an">
+          Harga menunya sangat terjangkau, dan kopi yang saya pesan
+          berkualitas tinggi. Suasana tenang membuat betah berlama-lama
+          di sana sambil menikmati snack ringan.
+        </p>
+        <div class="testi-footer-an">
+          <div class="testi-avatar-an"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-meta-an">
+            <strong>Pengunjung Anagata</strong>
+            <span>Lemon8 Review</span>
+            <div class="testi-stars-an">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card-an">
+        <div class="testi-qmark-an">"</div>
+        <p class="testi-text-an">
+          Cafe ini menawarkan tempat yang cozy dengan vibe yang sangat
+          menyenangkan. Setiap sudutnya sempurna untuk diabadikan dalam
+          foto. Recommended untuk dinikmati sore hingga malam.
+        </p>
+        <div class="testi-footer-an">
+          <div class="testi-avatar-an"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-meta-an">
+            <strong>Pengunjung Anagata</strong>
+            <span>Lemon8 Review</span>
+            <div class="testi-stars-an">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     LOKASI & JAM BUKA — LIGHT
+     ========================================================= -->
+<section id="lokasi" class="section-padding alt-section" aria-label="Lokasi dan Jam Buka">
+  <div class="container">
+    <div class="section-marker fade-in"></div>
+    <span class="section-label fade-in">Kunjungi Kami</span>
+    <h2 class="section-h2 section-h2-dark fade-in">TEMUKAN KAMI</h2>
+
+    <div class="lokasi-grid">
+
+      <!-- Info kiri -->
+      <div class="lokasi-info-an fade-in">
+
+        <div class="lokasi-blk-an">
+          <div class="lokasi-lbl-an">
+            <i class="fa-solid fa-location-dot"></i> Alamat
+          </div>
+          <p>
+            Desa Broto, Kecamatan Slahung,<br>
+            Kabupaten Ponorogo,<br>
+            Jawa Timur
+          </p>
+        </div>
+
+        <div class="lokasi-blk-an">
+          <div class="lokasi-lbl-an">
+            <i class="fa-regular fa-clock"></i> Jam Buka
+          </div>
+          <p>
+            Jadwal buka kami bersifat fleksibel.<br>
+            Selalu cek Instagram sebelum datang.
+          </p>
+          <div class="ig-reminder-note">
+            <i class="fa-brands fa-instagram" style="color:var(--amber); margin-right:6px;"></i>
+            Selalu cek IG Story kami sebelum berkunjung —
+            <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener"
+               style="color:var(--amber); font-weight:600;">@anagatacoffee</a>
+          </div>
+        </div>
+
+        <div class="lokasi-blk-an">
+          <div class="lokasi-lbl-an">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </div>
+          <p>
+            <strong>@anagatacoffee</strong><br>
+            3.000+ followers · 286 posts
+          </p>
+        </div>
+
+        <div class="lokasi-cta-an">
+          <a href="https://www.google.com/maps/place/Anagata+Coffee" target="_blank" rel="noopener" class="btn-lokasi-an" id="btn-gmaps">
+            <i class="fa-solid fa-location-dot"></i> BUKA DI GOOGLE MAPS
+          </a>
+          <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener" class="btn-lokasi-an" id="btn-ig">
+            <i class="fa-brands fa-instagram"></i> FOLLOW @ANAGATACOFFEE
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Peta kanan -->
+      <div class="lokasi-map-an fade-in">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.8!2d111.4133715!3d-8.0222461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e79731b597f464d%3A0x3c22fc5ada9f5c98!2sAnagata%20Coffee!5e0!3m2!1sid!2sid!4v1718000000003"
+          width="100%"
+          height="380"
+          style="border:0; border-radius:6px; filter: grayscale(30%) contrast(90%);"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Peta lokasi Anagata Coffee, Desa Broto, Slahung, Ponorogo">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     CTA AKHIR
+     ========================================================= -->
+<section class="cta-an" aria-label="Call to Action">
+  <div class="container">
+    <div class="cta-an-inner fade-in">
+      <h2 class="cta-an-title">
+        COME AS YOU ARE.<br>
+        LEAVE WITH <em>GOOD COFFEE.</em>
+      </h2>
+      <p class="cta-an-sub">
+        Desa Broto, Slahung, Ponorogo.<br>
+        Proudly brewing since 2023.
+      </p>
+      <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener"
+         class="btn-amber" id="cta-ig" style="display:inline-flex; font-size:12px;">
+        <i class="fa-brands fa-instagram"></i> CEK JADWAL DI INSTAGRAM
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer role="contentinfo">
+  <div class="container">
+
+    <div class="footer-inner-an">
+
+      <!-- Brand -->
+      <div>
+        <div class="footer-logo-an">ANAGATA <span>COFFEE</span></div>
+        <p class="footer-tagline-an">"Proudly brewing coffees at village since 2023."</p>
+        <p class="footer-address-an">
+          Desa Broto, Kec. Slahung,<br>
+          Kab. Ponorogo, Jawa Timur
+        </p>
+        <div class="footer-socials-an">
+          <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener" aria-label="Instagram Anagata Coffee">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.google.com/maps/place/Anagata+Coffee" target="_blank" rel="noopener" aria-label="Google Maps">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Nav -->
+      <div class="footer-nav-an">
+        <h4>Navigasi</h4>
+        <a href="#tentang">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#suasana">Suasana</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#lokasi">Lokasi</a>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider-an">
+
+    <div class="footer-bottom-an">
+      <p>
+        &copy; <span id="year"></span> Anagata Coffee &nbsp;·&nbsp;
+        <a href="https://instagram.com/anagatacoffee" target="_blank" rel="noopener">@anagatacoffee</a>
+      </p>
+      <p>
+        Website oleh <a href="https://kaizen.dev" target="_blank" rel="noopener">KAIZEN</a>
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
